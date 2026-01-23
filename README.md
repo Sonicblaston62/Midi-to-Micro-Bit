@@ -11,12 +11,16 @@ The third thing is that if you want good results, you should look for piano vers
 
 ---
 To run this, you can either download the python file or the exe file according to your preference.
+
+
 **Windows users**
 
 For windows you should download the .exe file as it is a lot simpler to run. All you need to do is drag and drop your midi file on top of the executable.
 
 This will open a command prompt where you can enter a multiplier for the tempo. The bpm of the original midi does not translate directly to Micro:bit; a multiplier of 1.1 or 1.2 works best in most cases. Press enter to finish converting. You should now see a text file with the same name and location as the midi.
-Linux or powerusers
+
+
+**Linux or powerusers**
 
 To run the python script you will need to install python and the mido library. This can be installed with:
 ```
